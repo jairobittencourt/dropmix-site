@@ -3,22 +3,83 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dropmix Comércio e Serviços Ltda</title>
-<meta name="description" content="Dropmix Comércio e Serviços Ltda, empresa de comércio de produtos para o consumidor em Jundiaí (SP), com venda pela Amazon Brasil.">
+<title>Dropmix · Consultoria de e-commerce e Amazon Ads</title>
+<meta name="description" content="Dropmix Comércio e Serviços Ltda, de Jundiaí (SP): consultoria de e-commerce para vendedores na Amazon, com gestão de campanhas de Amazon Ads, auditoria, relatórios e treinamento.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
   <a class="brand" href="/">Drop<span>mix</span></a>
-  <nav><a href="#empresa">Empresa</a><a href="#contato">Contato</a><a href="privacidade.html">Privacidade</a></nav>
+  <nav>
+    <a href="#anuncios">Amazon Ads</a>
+    <a href="#consultoria">Consultoria</a>
+    <a href="#empresa">Empresa</a>
+    <a href="#contato">Contato</a>
+  </nav>
 </header>
 <main>
-  <h1>Dropmix Comércio e Serviços Ltda</h1>
-  <p class="lead">Empresa de comércio de produtos para o consumidor final, sediada em Jundiaí (SP). Vendemos pela loja da Dropmix na Amazon Brasil.</p>
+  <h1>Consultoria de e-commerce e Amazon Ads para quem vende na Amazon</h1>
+  <p class="lead">A Dropmix é uma empresa de varejo e serviços de Jundiaí (SP). Vendemos na Amazon Brasil com a nossa própria loja e ajudamos outros vendedores e marcas a vender mais na Amazon, com gestão de anúncios, otimização da conta e dos produtos e decisões apoiadas em dados.</p>
+  <p><a class="button" href="#contato">Fale com a Dropmix</a></p>
+
+  <section id="anuncios">
+    <h2>Serviços de Amazon Ads</h2>
+    <p>Planejamos, operamos e medimos as campanhas de anúncios patrocinados dos nossos clientes na Amazon.</p>
+    <div class="grid">
+      <article class="card">
+        <h3>Gestão de campanhas</h3>
+        <p>Criação e gestão diária de campanhas de Sponsored Products, Sponsored Brands e Sponsored Display: estrutura de campanhas, palavras-chave e termos negativos, lances e orçamento.</p>
+      </article>
+      <article class="card">
+        <h3>Estratégia e auditoria</h3>
+        <p>Diagnóstico das campanhas existentes: termos que gastam sem vender, lances, ACoS e TACoS por produto, com um plano de ação priorizado pelo efeito no lucro.</p>
+      </article>
+      <article class="card">
+        <h3>Relatórios e análise</h3>
+        <p>Acompanhamento do desempenho dos anúncios junto com as vendas e a margem de cada produto, em relatórios periódicos com o que mudou e o que fazer a seguir.</p>
+      </article>
+      <article class="card">
+        <h3>Treinamento</h3>
+        <p>Capacitação da equipe do cliente para operar o Amazon Ads: tipos de campanha, leitura dos relatórios e rotina de otimização.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="consultoria">
+    <h2>Consultoria de e-commerce na Amazon</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Abertura e gestão de conta</h3>
+        <p>Cadastro da conta de vendedor, Brand Registry, envio para o FBA e a operação do dia a dia da conta.</p>
+      </article>
+      <article class="card">
+        <h3>Otimização de anúncios de produto</h3>
+        <p>Título, bullets, descrição, imagens, conteúdo A+ e palavras-chave dos produtos, para aparecer nas buscas e converter mais.</p>
+      </article>
+      <article class="card">
+        <h3>Pesquisa de produtos</h3>
+        <p>Seleção de produtos e fornecedores com dados de demanda, concorrência e margem.</p>
+      </article>
+      <article class="card">
+        <h3>Preço e Buy Box</h3>
+        <p>Precificação com margem e preço mínimo por produto e estratégia para ganhar e manter a Buy Box.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="como">
+    <h2>Como trabalhamos</h2>
+    <ol class="steps">
+      <li><strong>Conversa inicial:</strong> entendemos a operação, os produtos e os objetivos.</li>
+      <li><strong>Diagnóstico:</strong> analisamos conta, produtos e campanhas com os dados da própria Amazon.</li>
+      <li><strong>Plano e execução:</strong> combinamos o escopo e executamos ou orientamos a equipe do cliente.</li>
+      <li><strong>Acompanhamento:</strong> relatórios periódicos e ajustes com base nos resultados.</li>
+    </ol>
+  </section>
 
   <section id="empresa">
     <h2>A empresa</h2>
-    <p>A Dropmix seleciona produtos de fornecedores, cuida do estoque e da qualidade dos anúncios e atende os clientes pela Amazon Brasil, que faz a entrega e o pagamento dos pedidos.</p>
+    <p>Além da consultoria, a Dropmix opera a própria loja na Amazon Brasil: seleciona produtos de fornecedores, cuida do estoque e dos anúncios e atende os clientes, que recebem pela Amazon. A experiência da nossa loja é a base do que oferecemos aos clientes.</p>
     <div class="card">
       <dl>
         <dt>Razão social</dt><dd>Dropmix Comércio e Serviços Ltda</dd>
@@ -31,11 +92,35 @@
 
   <section id="contato">
     <h2>Contato</h2>
-    <p>Para falar com a Dropmix, escreva para <a href="mailto:jbittencourt@dropmix.com.br">jbittencourt@dropmix.com.br</a>. Para dúvidas sobre um pedido feito na Amazon, use também a mensagem ao vendedor na sua conta Amazon.</p>
+    <p>Conte um pouco sobre a sua operação na Amazon. O formulário abre o seu programa de e-mail com a mensagem pronta para a Dropmix.</p>
+    <form id="form-contato" class="card form">
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>Empresa<input name="empresa" autocomplete="organization"></label>
+      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Assunto
+        <select name="assunto">
+          <option>Amazon Ads</option>
+          <option>Consultoria de e-commerce na Amazon</option>
+          <option>Outro assunto</option>
+        </select>
+      </label>
+      <label>Mensagem<textarea name="mensagem" rows="5" required></textarea></label>
+      <button type="submit" class="button">Enviar mensagem</button>
+    </form>
   </section>
 </main>
 <footer>
-  © 2026 Dropmix Comércio e Serviços Ltda · CNPJ 12.899.299/0002-28 · <a href="privacidade.html">Política de privacidade</a>
+  © 2026 Dropmix Comércio e Serviços Ltda · CNPJ 12.899.299/0002-28 · <a href="privacidade.html">Política de privacidade</a><br>
+  Amazon, Amazon Ads e Sponsored Products são marcas da Amazon.com, Inc. ou de suas afiliadas. A Dropmix é uma empresa independente e não é afiliada à Amazon.
 </footer>
+<script>
+document.getElementById("form-contato").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target;
+  var assunto = "Contato pelo site: " + f.assunto.value;
+  var corpo = "Nome: " + f.nome.value + "\nEmpresa: " + f.empresa.value + "\nE-mail: " + f.email.value + "\n\n" + f.mensagem.value;
+  window.location.href = "mailto:jbittencourt@dropmix.com.br?subject=" + encodeURIComponent(assunto) + "&body=" + encodeURIComponent(corpo);
+});
+</script>
 </body>
 </html>
